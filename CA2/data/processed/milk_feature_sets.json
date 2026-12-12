@@ -1,0 +1,30 @@
+{
+    "FS1 - Temporal": [
+        "time_index",
+        "month_sin",
+        "month_cos",
+        "days_in_month"
+    ],
+    "FS2 - Historical": [
+        "time_index",
+        "month_sin",
+        "month_cos",
+        "days_in_month",
+        "milk_lag_1",
+        "milk_lag_12"
+    ],
+    "FS3 - Extended": [
+        "time_index",
+        "month_sin",
+        "month_cos",
+        "days_in_month",
+        "milk_lag_1",
+        "milk_lag_12",
+        "milk_rolling_mean_3",
+        "milk_rolling_mean_12",
+        "milk_rolling_std_3",
+        "milk_rolling_std_12",
+        "milk_mom_growth_lag1",
+        "milk_yoy_growth_lag1"
+    ]
+}

@@ -1,0 +1,13 @@
+month,month_name,mean_intake,seasonal_index,cv_pct,mean_daily_intake,volume_category,planning_priority,economic_observations,combined_exposure_months,combined_exposure_pct
+1,Jan,161.93545454545455,24.43420790020505,12.916494858628807,5.223724340175953,Low Volume,Evaluate maintenance opportunities and prepare resources,15,0,0.0
+2,Feb,316.83454545454543,47.80670900843581,15.257685003779976,11.206842812360053,Low Volume,Evaluate maintenance opportunities and prepare resources,15,0,0.0
+3,Mar,704.5554545454546,106.3093595032017,16.832929150473184,22.727595307917888,Elevated Volume,Mobilise resources and maintain contingency capacity,15,0,0.0
+4,Apr,940.0118181818181,141.83703166533647,12.180096286668622,31.333727272727273,Peak Volume,Maintain operational readiness and monitor throughput,15,4,26.666666666666668
+5,May,1070.7945454545454,161.5706493397825,10.023201367136087,34.541759530791786,Peak Volume,Maintain operational readiness and monitor throughput,15,3,20.0
+6,Jun,984.4636363636364,148.54430259649496,9.216626916999184,32.81545454545455,Peak Volume,Maintain operational readiness and monitor throughput,15,3,20.0
+7,Jul,930.9272727272728,140.4662776637604,10.221263671699155,30.029912023460408,Peak Volume,Maintain operational readiness and monitor throughput,15,4,26.666666666666668
+8,Aug,844.6827272727273,127.45296220538722,10.2528843698768,27.247829912023462,Elevated Volume,Mobilise resources and maintain contingency capacity,14,3,21.428571428571427
+9,Sep,716.1836363636364,108.06391913836231,9.944875775646025,23.87278787878788,Elevated Volume,Mobilise resources and maintain contingency capacity,14,0,0.0
+10,Oct,615.8027272727272,92.91758809662994,11.1643748266997,19.864604105571846,Moderate Volume,Adjust resources and review operational performance,14,0,0.0
+11,Nov,430.52000000000004,64.96054378408853,14.142854113600828,14.350666666666667,Moderate Volume,Adjust resources and review operational performance,14,0,0.0
+12,Dec,236.1772727272727,35.6364490983151,15.537075008462297,7.618621700879766,Low Volume,Evaluate maintenance opportunities and prepare resources,14,0,0.0
